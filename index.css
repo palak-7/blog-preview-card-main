@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Figtree, sans-serif;
+}
+
+.container {
+  width: 230px;
+  height: 300px;
+  background-color: white;
+  border-radius: 15px;
+  border: 1px solid black;
+  box-shadow: 5px 5px;
+}
+
+.card-image {
+  border-radius: 25px;
+  padding: 15px;
+  width: 230px;
+}
+
+.learning-tag {
+  font-size: 9px;
+  font-weight: 900;
+  display: flex;
+}
+
+.learning-tag div {
+  background-color: hsl(47, 88%, 63%);
+  margin-left: 15px;
+  border-radius: 3px;
+  padding: 5px 10px;
+}
+
+.published {
+  margin-left: 15px;
+  font-size: 9px;
+  margin-top: 5px;
+}
+
+h5 {
+  margin-top: 10px;
+  font-weight: 900;
+  margin-left: 15px;
+}
+
+p {
+  font-size: 10px;
+  margin-left: 15px;
+  margin-top: 10px;
+  color: hsl(0, 0%, 42%);
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+  margin: 10px 15px;
+}
+
+.author img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.author span {
+  font-size: 9px;
+  font-weight: 800;
+  margin-left: 5px;
+}
